@@ -1,9 +1,9 @@
 name: Build and Push on Unbound Release
 
 on:
-  schedule:
-    # Check for new releases every 6 hours
-    - cron: '0 */6 * * *'
+  # schedule:
+  #   # Check for new releases every 6 hours
+  #   - cron: '0 */6 * * *'
   workflow_dispatch:
     inputs:
       force_build:
